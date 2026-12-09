@@ -1,0 +1,663 @@
+/*
+[Español] Ajustes realizados en los estilos:
+
+- Se han añadido nuevos estilos que sustituyen a los globales (por ejemplo, section, article...).
+- Se ha mejorado el aspecto visual de algunos elementos así como la respuesta de sus media queries.
+
+[English]
+
+- New styles have been added to take over the global properties (i.e section, article...).
+- Some elements have been improved to reflect better visuals, as well as how they respond to their respective media queries.
+*/
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    margin: 5px;
+    border: 1px black solid;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+h3.bakery-items-list {
+    text-shadow: 1px 2px 10px maroon;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: 30px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(255, 191, 149);
+}
+
+li {
+    font-size: 17px;
+    display: inline;
+    margin: 20px;
+    text-wrap: nowrap;
+}
+
+.header-logo {
+    display: flex;
+    justify-content: start;
+    width: 35%;
+    height: 35%;
+}
+
+#header-top {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: end;
+    align-content: center;
+    flex-grow: 1;
+    background-color: bisque;
+    color: maroon;
+}
+
+.header-items {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.button {
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: salmon;
+    color: white;
+}
+
+.menu-list:hover {
+    color: salmon;
+}
+
+body {
+    background-color: rgb(255, 247, 236);
+}
+
+section.title-section {
+    padding: 70px;
+    background-image: url(../img/sample2.jpg);
+    background-blend-mode: difference;
+    scale: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-inline: 20px;
+    margin-bottom: 1rem;
+}
+
+#dancing-script {
+    font-family: "Dancing Script", cursive;
+    font-size: 90px;
+    font-optical-sizing: auto;
+    font-style: normal;
+    border-top: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+    text-shadow: 2px 2px black;
+    padding-top: 50px;
+    text-align: center;
+}
+
+.dancing-script {
+    padding-bottom: 20px;
+    color: rgb(255, 198, 176);
+    font-family: "Dancing Script", cursive;
+    font-size: 50px;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-shadow: 2px 2px black;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin: 25px;
+    margin-bottom: .5rem;
+    gap: 10px;
+}
+
+#card-test {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin: 25px;
+    margin-bottom: .5rem;
+    gap: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: bisque;
+    padding: 7px;
+    border: 5px outset rgb(245, 166, 71);
+    border-radius: 25px;
+}
+
+.container {
+    text-align: center;
+    color: black;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    background-color: white;
+    border-radius: 12px;
+    font-size: 17px;
+    border: 1px black solid;
+}
+
+button {
+    margin: 10px;
+    padding: 5px;
+    border-radius: 12px;
+}
+
+h4.bakery-product-name,
+.header-desc {
+    color: maroon;
+}
+
+#section-two {
+    display: flex;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    background-color: bisque;
+}
+
+.image-employee {
+    object-fit: cover;
+    order: 3;
+    width: auto;
+    height: 300px;
+    border: 5px rgb(219, 139, 20) outset;
+    border-radius: 25px;
+}
+
+.header-desc {
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+
+.section-two-desc {
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+    align-content: center;
+}
+
+article.dancing-script {
+    padding: 50px;
+    background-image: url(../img/award_winning.jpg);
+    background-blend-mode: multiply;
+    scale: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-inline: 20px;
+}
+
+h2.sue-ellen-francisco {
+        color: rgb(204, 75, 35);
+        text-shadow: 1px 1px rgb(82, 45, 23);
+        font-family: "Sue Ellen Francisco";
+        font-weight: 500;
+        font-size: 70px;
+        font-style: normal;
+        text-align: center;
+        margin: 1rem;
+        width: 100%;
+    }
+
+.section-form {
+    margin: 2rem 2rem;
+}
+
+.description-container {
+    margin: 2rem 2rem;
+    display: flex;
+    align-items: center;
+}
+
+.description-box {
+    display: flex;
+    flex-direction: column;
+    font-size: 25px;
+    gap: 20px;
+    width: calc((100% - 20px) /2);
+}
+
+.form-box {
+    margin: 2rem 2rem;
+    background-color: bisque;
+    border: 5px outset lightcoral;
+    border-radius: 25px;
+    width: calc((100% - 20px) /2);
+}
+
+#product-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 1rem;
+}
+
+#product-container {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+    margin: 1rem 1rem;
+    gap: 20px;
+    border-radius: 25px;
+}
+
+#cart-button {
+    color: white;
+    background: linear-gradient(0deg, rgb(105, 66, 66), rgb(255, 171, 14));
+    border: none;
+    &:hover {
+        opacity: .9;
+    }
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.button-container-style {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.button-style {
+    padding: 1rem;
+    color: white;
+    background: linear-gradient(0deg, rgb(105, 66, 66), rgb(255, 171, 14));
+    border: none;
+    &:hover {
+        opacity: .9;
+    }
+}
+
+#submit-button {
+    font-size: larger;
+    margin: .5rem;
+    padding: 1rem;
+    color: white;
+    background: linear-gradient(0deg, rgb(105, 66, 66), rgb(233, 110, 94));
+    border: none;
+    &:hover {
+        opacity: .9;
+    }
+}
+
+.form-name {
+    color: maroon;
+    margin: 1rem;
+    padding: 1rem;
+    background-color: bisque;
+    border: 5px outset lightcoral;
+    border-radius: 15px;
+}
+
+.form-description {
+    color: maroon;
+    padding: 1rem;
+    background-color: bisque;
+    border: 5px outset lightcoral;
+    border-radius: 15px;
+}
+
+#count {
+    height: 50px;
+    width: 50px;
+    border: 1px groove rgb(235, 110, 110);
+    border-radius: 50%;
+    padding: 1rem;
+    background-color: white;
+    border-color: lightcoral;
+    font-size: larger;
+    text-align: center;
+}
+
+.increase-button {
+    margin: 1rem;
+    padding: 1rem;
+    color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(0deg, rgb(105, 66, 66), rgb(233, 110, 94));
+    &:hover {
+        opacity: .9;
+    }
+}
+
+.decrease-button {
+    margin: 1rem;
+    padding: 1rem;
+    color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(0deg, rgb(105, 66, 66), rgb(233, 110, 94));
+    &:hover {
+        opacity: .9;
+    }
+}
+
+#cancel-button {
+    font-size:medium;
+    margin: .5rem;
+    padding: 1rem;
+    color: white;
+    background: linear-gradient(0deg, rgb(105, 66, 66), rgb(233, 110, 94));
+    border: none;
+    &:hover {
+        opacity: .9;
+    }
+}
+
+.button-style#one,
+.button-style#two {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+#error-message {
+    text-align: center;
+}
+/* ---------- */
+
+.box {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-grow: 1;
+}
+
+#award {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    text-align: center;
+}
+
+.footer-description {
+    font-size: 30px;
+    padding-top: 10px;
+    color: white;
+    text-align: center;
+}
+
+footer {
+    background-color: bisque;
+    color: black;
+    margin-top: 50px;
+    padding-top: 7px;
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: row;
+}
+
+#footer-images {
+    display: flex;
+    flex-grow: 1;
+    width: 90px;
+    height: 90px;
+}
+
+.footer-img {
+    width: auto;
+    height: auto;
+    border: 0px;
+    background-color: maroon;
+}
+
+.footer-content {
+    display: flex;
+}
+
+.footer-column-one {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 50px;
+}
+
+.footer-column-two {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.menu-list-two {
+    text-align: center;
+}
+
+.menu-list-two:hover {
+    color: brown;
+}
+
+.footer-end {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    padding-top: 20px;
+}
+
+@media screen and (max-width: 992px) {
+    img {
+        width: 200px;
+        height: 200px;
+    }
+
+    section {
+        padding: 40px;
+        scale: 80%;
+    }
+
+    .button {
+        scale: 80%;
+    }
+
+    .image-employee {
+        height: 200px;
+    }
+
+    .paragraph {
+        font-size: larger;
+    }
+
+    .header-desc {
+        font-size: 30px;
+    }
+
+    #section-two {
+        padding: 15px;
+    }
+
+    .section-two-desc {
+        font-size: 15px;
+    }
+
+    footer {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .footer-list {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    #footer-images {
+        display: flex;
+    }
+
+    /* New section: Form */
+
+    .section-form {
+        margin: .5rem;
+    }
+
+    .description-container {
+        margin: .5rem;
+    }
+
+    .description-box {
+        margin: .5rem;
+    }
+
+    .form-box {
+        margin: .5rem;
+        background-color: bisque;
+    }
+
+    #product-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 1rem;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    img {
+        width: 400px;
+        height: 400px;
+    }
+
+    section {
+        padding: 30px;
+        scale: 70%;
+    }
+
+    .image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    #header-top {
+        flex-direction: column;
+
+    }
+
+    #section-two {
+        align-items: center;
+    }
+
+    .button {
+        text-align: center;
+    }
+
+    #footer-images {
+        display: flex;
+        scale: 90%;
+    }
+
+    /* New section: Form */
+
+
+    ul.header-container {
+        display: flex;
+        margin: 1rem;
+    }
+
+    img {
+        width: 400px;
+        height: 400px;
+    }
+
+    h4.bakery-product-name {
+        font-size: larger;
+    }
+
+    button {
+        font-size: larger;
+        padding: 25px;
+    }
+
+    h2.sue-ellen-francisco {
+        margin: .5rem;
+    }
+
+    .section-form {
+        margin: .5rem;
+    }
+
+    .description-container {
+        margin: .5rem;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .form-box {
+        width: 100%;
+    }
+
+    .description-box {
+        width: 100%;
+    }
+
+    .button-style#one,
+    .button-style#two {
+        height: 75px;
+        width: 75px;
+    }
+
+}
